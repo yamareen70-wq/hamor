@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; script-src 'self' 'unsafe-inline'; object-src 'none'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>هامور 360</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<div class="scene" id="scene">
+  <div class="stage" id="stage">
+  <video id="bgvid" muted loop playsinline webkit-playsinline autoplay preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" tabindex="-1"></video>
+  <canvas id="bgcv"></canvas>
+  <video id="bgvid2" muted loop playsinline webkit-playsinline autoplay preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" tabindex="-1"></video>
+  <canvas id="bgcv2"></canvas>
+  <button class="shop" id="shop" aria-label="سوق السفن"></button>
+    <button class="shop" id="house" aria-label="المستودع" ></button>
+    <img id="defplat" alt="المنارة الدفاعية" style="display:none" src="assets/asset-e09bc1933618dd4f.webp">
+  </div>
+  <div class="frame">
+    <div class="pc" id="pc">
+      <div class="pcav"><button class="av" id="av" aria-label="الملف الشخصي"><span class="avp" id="avp">＋</span></button></div>
+      <div class="pcimg"></div><div class="pcimg2"></div><div class="pcimg3"></div><div class="pcimg4"></div>
+      <div class="pname" id="pname"></div>
+      <div class="pbadge" id="pbadge">VIP 0</div><div class="plvl" id="plvl">Lv.1</div>
+    </div>
+    <div class="pmenu" id="pmenu"><button id="pm_edit">تعديل الملف الشخصي</button><button id="pm_set">الإعدادات</button></div>
+    <div class="gold" id="goldbox"><span class="gv" id="coins">0</span></div>
+    <div class="ruby rubybox" id="rubybox"><span class="gv" id="ruby">0</span><button id="rubyplus" type="button" aria-label="شراء ياقوت"></button><img class="rubyico" id="rubyico" alt="ياقوت أحمر" src="assets/asset-ade3a69ce71665ba.webp"><button class="rbplus" id="rbplus" aria-label="شراء ياقوت"></button></div>
+    <div class="sbrow">
+      <div class="hbw fshw"><button class="hb" id="setbtn" aria-label="الإعدادات">⚙️</button></div>
+      <div class="hbw fshw"><button class="hb fishbtn" aria-label="الأسماك المستكشفة">🐟</button><span class="ftn"><span id="ft">0</span></span></div>
+      <div class="sh"><button class="shipbtn" aria-label="السفينة 1"><i class="sic" data-k=""></i></button><i class="orb off" id="o0"></i></div>
+      <div class="sh"><button class="shipbtn" aria-label="السفينة 2"><i class="sic" data-k=""></i></button><i class="orb off" id="o1"></i></div>
+      <div class="sh"><button class="shipbtn" aria-label="السفينة 3"><i class="sic" data-k=""></i></button><i class="orb off" id="o2"></i></div>
+    </div>
+    <div class="hbw hbh vhome"><button class="hb" id="hb_home" aria-label="العودة إلى محيطي">🏠</button></div>
+    <div class="hudcol">
+      <div class="hbw"><button class="hb giftbtn" id="giftbtn" aria-label="الهدايا">🎁</button><img class="nstar giftstar" id="giftstar" alt=""></div>
+    </div>
+  </div>
+  <button class="nkfold" id="nkfold" aria-label="طيّ شريط التفجير">◀</button>
+  <button class="nukebar" id="nukebar" aria-label="الذريات الأخيرة"><span class="nkt" id="nkt"></span></button>
+  <button class="admfab" id="admfab">لوحة الإدارة</button>
+  <div class="nkp-back" id="nkback"><div class="nkp" id="nkp"><div class="rib">الذريات الأخيرة</div><button class="x" id="nkx" aria-label="إغلاق">✕</button><div class="lst" id="nklist"></div><div class="nkf">آخر 10 ضربات بالقنبلة الذرية</div></div></div>
+  <div class="wh" id="wh"></div>
+  <div id="vip"><div id="vbox"><svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="vg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe08f"/><stop offset=".5" stop-color="#e2ad4a"/><stop offset="1" stop-color="#a8701c"/></linearGradient>
+<symbol id="vcurl" viewBox="0 0 60 50"><path d="M58 40 C40 40 22 36 14 26 C6 16 14 5 24 8 C32 11 31 21 23 20" fill="none" stroke="url(#vg)" stroke-width="5.5" stroke-linecap="round"/><circle cx="23" cy="20" r="3.2" fill="#f6cf6c"/></symbol>
+<symbol id="vcor" viewBox="0 0 70 70"><path d="M4 66 C4 30 30 4 66 4" fill="none" stroke="url(#vg)" stroke-width="7" stroke-linecap="round"/><path d="M14 66 C14 40 34 14 66 14" fill="none" stroke="#7a4a1c" stroke-width="2" stroke-linecap="round" opacity=".7"/><circle cx="66" cy="4" r="4" fill="#f6cf6c"/><circle cx="4" cy="66" r="4" fill="#f6cf6c"/></symbol>
+<symbol id="vgem" viewBox="0 0 64 56"><polygon points="12,2 52,2 62,18 32,54 2,18" fill="#e8205a" stroke="#8a0c33" stroke-width="3" stroke-linejoin="round"/><polygon points="12,2 22,18 32,2" fill="#ff6a97"/><polygon points="32,2 42,18 52,2" fill="#ff4f86"/><polygon points="22,18 42,18 32,54" fill="#c4144a"/><polygon points="2,18 22,18 32,54" fill="#d81a54"/><polygon points="62,18 42,18 32,54" fill="#b20f42"/></symbol>
+<symbol id="vship" viewBox="0 0 64 56"><path d="M6 38 H58 C54 48 46 52 36 52 H26 C16 52 10 48 6 38Z" fill="#8a5a2c" stroke="#4a2a10" stroke-width="2.5" stroke-linejoin="round"/><rect x="31" y="6" width="3" height="34" fill="#4a2a10"/><path d="M33 8 C48 12 54 24 54 34 H33Z" fill="#f1e1b8" stroke="#8a6a3c" stroke-width="2"/><path d="M30 14 C18 18 12 26 12 34 H30Z" fill="#e6d19a" stroke="#8a6a3c" stroke-width="2"/></symbol>
+</defs></svg><div id="vframe"></div><svg class="vor" style="left:0;top:9.4cqw;width:9cqw;height:9cqw"><use href="#vcor"/></svg><svg class="vor" style="right:0;top:9.4cqw;width:9cqw;height:9cqw;transform:scaleX(-1)"><use href="#vcor"/></svg><svg class="vor" style="left:0;bottom:0;width:9cqw;height:9cqw;transform:scaleY(-1)"><use href="#vcor"/></svg><svg class="vor" style="right:0;bottom:0;width:9cqw;height:9cqw;transform:scale(-1,-1)"><use href="#vcor"/></svg><svg class="vor" style="left:20cqw;top:1.2cqw;width:11cqw;height:9.2cqw"><use href="#vcurl"/></svg><svg class="vor" style="right:20cqw;top:1.2cqw;width:11cqw;height:9.2cqw;transform:scaleX(-1)"><use href="#vcurl"/></svg><div id="varch"><span>VIP</span></div><div id="vpanel"></div><div class="vc f" style="left:11.2cqw;top:25.3cqw"><div class="vv">+300 نقطة VIP</div><div class="vs" id="vslot1"><img alt="صرة ياقوت كبيرة" src="assets/asset-d0c7f19f08560701.webp"><span class="vq"><svg><use href="#vgem"/></svg>9,000</span></div><div class="vn">صرة ياقوت كبيرة</div><button class="vb" type="button" id="vbuy1">شراء</button></div><div class="vc f" style="left:51.8cqw;top:25.3cqw"><div class="vv">+100 نقطة VIP</div><div class="vs" id="vslot0"><img alt="صرة ياقوت صغيرة" src="assets/asset-f1366a9b9d33260a.webp"><span class="vq"><svg><use href="#vgem"/></svg>3,000</span></div><div class="vn">صرة ياقوت صغيرة</div><button class="vb" type="button" id="vbuy0">شراء</button></div><div class="vc f" style="left:11.2cqw;top:61.6cqw"><div class="vv">+1200 نقطة VIP</div><div class="vs" id="vslot3"><img alt="صندوق ياقوت كبير" src="assets/asset-1036a108b5955a2b.webp"><span class="vq"><svg><use href="#vgem"/></svg>30,000</span></div><div class="vn">صندوق ياقوت كبير</div><button class="vb" type="button" id="vbuy3">شراء</button></div><div class="vc f" style="left:51.8cqw;top:61.6cqw"><div class="vv">+600 نقطة VIP</div><div class="vs" id="vslot2"><img alt="صندوق ياقوت" src="assets/asset-8705b75cf6d2f44a.webp"><span class="vq"><svg><use href="#vgem"/></svg>15,000</span></div><div class="vn">صندوق ياقوت</div><button class="vb" type="button" id="vbuy2">شراء</button></div><div class="vc f" style="left:11.2cqw;top:97.8cqw"><div class="vv">+6500 نقطة VIP</div><div class="vs" id="vslot5"><img alt="خزنة ياقوت" src="assets/asset-b9999a3fc6e97ea0.webp"><span class="vq"><svg><use href="#vgem"/></svg>150,000</span></div><div class="vn">خزنة ياقوت</div><button class="vb" type="button" id="vbuy5">شراء</button></div><div class="vc f" style="left:51.8cqw;top:97.8cqw"><div class="vv">+2500 نقطة VIP</div><div class="vs" id="vslot4"><img alt="برميل ياقوت" src="assets/asset-59139d3843f1456e.webp"><span class="vq"><svg><use href="#vgem"/></svg>60,000</span></div><div class="vn">برميل ياقوت</div><button class="vb" type="button" id="vbuy4">شراء</button></div><div class="vc f" style="left:11.2cqw;top:134.1cqw"><div class="vv">+25000 نقطة VIP</div><div class="vs" id="vslot7"><img alt="حمولة ياقوت" src="assets/asset-6f4196246ea9da3d.webp"><span class="vq"><svg><use href="#vgem"/></svg>600,000</span></div><div class="vn">حمولة ياقوت</div><button class="vb" type="button" id="vbuy7">شراء</button></div><div class="vc f" style="left:51.8cqw;top:134.1cqw"><div class="vv">+14000 نقطة VIP</div><div class="vs" id="vslot6"><img alt="عربة ياقوت" src="assets/asset-334e64ea27b186ef.webp"><span class="vq"><svg><use href="#vgem"/></svg>300,000</span></div><div class="vn">عربة ياقوت</div><button class="vb" type="button" id="vbuy6">شراء</button></div><div id="vsoon"><div class="vc vsc"><div class="vs vsv"><img id="vshipi" alt="سفينة التنين الذهبي" decoding="async"></div><div class="vn">سفينة التنين الذهبي</div><div class="vsd"><span dir="rtl" style="font-size:2.8cqw;display:block;line-height:3.4cqw;white-space:nowrap">3,000 ياقوتة</span><span dir="rtl" style="font-size:2.8cqw;display:block;line-height:3.4cqw;white-space:nowrap">300 نقطة VIP</span></div><button class="vb" type="button" id="vbuyS" style="direction:ltr">$9.99</button></div><div class="vc vsc"><div class="vs vsv"><img id="vshipi3" alt="سفينة التنين الذهبي ×3" decoding="async"></div><div class="vn">3 سفن التنين الذهبي</div><div class="vsd"><span dir="rtl" style="font-size:2.8cqw;display:block;line-height:3.4cqw;white-space:nowrap">12,000 ياقوتة</span><span dir="rtl" style="font-size:2.8cqw;display:block;line-height:3.4cqw;white-space:nowrap">400 نقطة VIP</span></div><button class="vb" type="button" id="vbuyS3" style="direction:ltr">$26.99</button></div></div><button id="vt1" class="vtab" type="button" aria-label="الياقوت"><span>الياقوت</span><svg><use href="#vgem"/></svg></button><button id="vt2" class="vtab" type="button" aria-label="السفن"><span>السفن</span><svg><use href="#vship"/></svg></button><button id="vx" type="button" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="4.2" stroke-linecap="round"/></svg></button></div></div>
+  <button id="wback" type="button" aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="#fff3d0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
+  <script src="ui.js"></script>
+  <nav class="dock">
+    <button data-n="البريد" aria-label="البريد" style="left:11.7%"></button>
+    <button data-n="المهام" aria-label="قائمة المهام" style="left:30.6%"></button>
+    <button data-n="الترتيب" aria-label="الترتيب" style="left:50%;width:22%"></button>
+    <button data-n="المتجر" aria-label="المتجر" style="left:69.5%"></button>
+    <button data-n="القبيلة" aria-label="القبيلة" style="left:88.7%"></button>
+  </nav>
+  <div class="toast" id="toast"></div>
+  <div class="modal" id="modal"><div class="box" id="box"></div></div>
+</div>
+
+<div id="auth" class="ld"><div id="sfg"><div id="pbar"><i id="pfill"></i><b id="ppct">0%</b></div></div><div class="card">
+<h1>هامور 360</h1>
+<p class="sub">سجّل دخولك ليُحفظ تقدّمك على حسابك</p>
+<div id="aform" style="display:none">
+<input id="aem" type="email" placeholder="البريد الإلكتروني" autocomplete="email">
+<input id="apw" type="password" placeholder="كلمة السر (6 أحرف على الأقل)" autocomplete="current-password">
+<button id="alog">تسجيل الدخول</button>
+<button id="asig" class="alt">إنشاء حساب جديد</button>
+<button id="afor" type="button" style="background:none;color:#7a4a00;text-decoration:underline;font-weight:700;font-size:.95em;margin-top:6px">نسيت كلمة السر؟</button>
+</div>
+<div id="arec" style="display:none">
+<p class="sub" style="margin:6px 0">اكتب كلمة السر الجديدة</p>
+<input id="anp" type="password" placeholder="كلمة السر الجديدة (6 أحرف على الأقل)" autocomplete="new-password">
+<input id="anp2" type="password" placeholder="أعد كتابة كلمة السر" autocomplete="new-password">
+<button id="anpb">حفظ كلمة السر</button>
+</div>
+<div id="aload">جارٍ التحميل…</div>
+<div class="msg" id="amsg"></div>
+<button id="aretry" class="alt" style="display:none">إعادة المحاولة</button>
+<button id="areset" class="alt" style="display:none">مسح بيانات هذا الجهاز وإعادة المحاولة</button>
+</div></div>
+<div id="syncdot" title="الحفظ"></div>
+
+
+<script src="game.js"></script>
+<script src="offline.js"></script>
+</body>
+</html>
