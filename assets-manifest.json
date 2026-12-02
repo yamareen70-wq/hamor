@@ -973,5 +973,20 @@
     "mime": "image/webp",
     "bytes": 4882,
     "sha256": "a19223037488b221ff1352b64f4923dda75e111d979c3a04be33c539eaa6a19b"
+  },
+  "sea-day.webp": {
+    "mime": "image/webp",
+    "bytes": 386348,
+    "sha256": "e972d15c9a8bbf21939097123d46b2196f5e534c424568b942803f17b489e1fc"
+  },
+  "sea-dusk.webp": {
+    "mime": "image/webp",
+    "bytes": 355564,
+    "sha256": "8d31b951db94f8f4529be087cab11574db98aac8bea9b69b0a538c585d21159b"
+  },
+  "sea-night.webp": {
+    "mime": "image/webp",
+    "bytes": 717886,
+    "sha256": "49da7ea94420a8cfd335d990a416fc892c677ed258934f471c621192b19c17a6"
   }
 }

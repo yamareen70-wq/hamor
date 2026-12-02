@@ -7,7 +7,7 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg)}
 body{font-family:"Noto Naskh Arabic","Geeza Pro","Segoe UI",Tahoma,serif;color:var(--ink);-webkit-tap-highlight-color:transparent}
 .scene{position:relative;width:100%;max-width:480px;margin:0 auto;height:100vh;height:100dvh;background:#000;overflow:hidden;user-select:none}
-.stage,.vstage{position:absolute;left:50%;top:50%;width:max(100%,calc(100vh*1438/2576));width:max(100%,calc(100dvh*1438/2576));aspect-ratio:1438/2576;transform:translate(-50%,-50%);background:url("assets/asset-9399c062e80e128d.jpg") center/100% 100% no-repeat}
+.stage,.vstage{position:absolute;left:50%;top:50%;width:max(100%,calc(100vh*1438/2576));width:max(100%,calc(100dvh*1438/2576));aspect-ratio:1438/2576;transform:translate(-50%,-50%);background:url("assets/sea-day.webp") center/100% 100% no-repeat}
 .frame{position:absolute;top:0;left:0;right:0;aspect-ratio:2576/425;background:url("assets/asset-7abb059334c9a0fc.jpg") center/100% 100% no-repeat;z-index:6}
 .frame .orb{position:absolute;width:3.4%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#bdbdbd,#6e6e6e 55%,#383838);border:2px solid #c9a24a;opacity:0;transition:opacity .4s;cursor:pointer}
 .frame .orb.off{opacity:1}
